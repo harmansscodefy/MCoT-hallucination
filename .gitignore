@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.environments/
+
+# Model checkpoints and weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt/
+models/
+checkpoints/
+
+# Generated experiment outputs
+results/
+outputs/
+*.log
+*_baseline.json
+*_activation.json
+*_generated.json
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Temporary R1 test and evaluation outputs
+*_test.json
+*_chair_results.json
