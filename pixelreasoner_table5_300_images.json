@@ -1,0 +1,1202 @@
+[
+  {
+    "image_id": "COCO_val2014_000000159791.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000088360.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000350051.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000522015.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000108681.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000557402.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000111031.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000108088.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000103122.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000469356.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000124486.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000477805.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000553931.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000367142.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000395531.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000407822.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000340278.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000572051.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000252127.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000265822.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000386164.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000398682.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000258113.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000241340.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000566025.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000213247.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000304964.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000450464.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000517018.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000496954.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000575372.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000216419.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000523565.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000281424.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000310906.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000532610.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000222053.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000173783.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000381413.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000533166.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000396676.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000137004.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000175382.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000376469.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000372150.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000301453.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000180800.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000179898.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000581338.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000539419.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000246197.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000223764.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000214753.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000317330.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000014940.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000492878.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000435321.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000415393.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000196484.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000044195.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000038479.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000353136.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000235352.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000398222.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000066632.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000569618.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000230015.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000310560.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000361933.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000577924.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000574316.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000499374.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000265462.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000125076.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000308394.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000570386.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000078488.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000546164.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000350132.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000289938.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000062824.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000569703.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000197749.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000434576.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000386525.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000210766.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000509526.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000015811.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000356623.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000000338.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000540828.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000143120.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000048044.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000131335.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000015663.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000509129.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000475723.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000388766.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000346587.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000202825.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000442809.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000481518.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000024636.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000426182.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000149592.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000347058.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000232262.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000260695.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000457986.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000090956.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000358799.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000076087.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000520273.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000471497.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000287469.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000474272.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000158744.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000492163.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000171062.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000125853.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000259216.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000017409.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000050232.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000362812.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000101341.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000233567.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000405226.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000185614.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000013525.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000574633.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000299039.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000311471.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000094577.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000559838.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000042215.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000035282.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000390769.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000116819.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000460188.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000463865.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000375881.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000187647.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000229342.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000540176.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000115075.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000358502.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000135890.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000399129.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000535106.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000431047.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000345993.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000413839.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000418275.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000148620.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000443688.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000509497.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000579158.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000054011.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000581749.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000537369.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000001799.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000421833.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000080194.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000039468.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000516795.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000186927.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000159662.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000166896.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000361481.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000581317.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000125069.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000245301.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000467477.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000513060.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000534162.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000368220.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000264919.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000169584.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000571313.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000314027.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000032570.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000095476.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000034915.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000279674.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000502318.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000454143.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000378968.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000204935.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000088102.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000024112.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000038875.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000446902.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000355124.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000268394.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000252507.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000137992.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000362852.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000422877.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000272153.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000211713.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000491464.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000103603.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000411768.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000233491.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000291551.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000460652.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000241064.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000268539.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000390147.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000133233.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000126657.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000249301.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000424812.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000323000.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000035671.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000572811.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000012744.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000300375.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000176007.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000012238.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000384666.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000457684.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000226967.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000213904.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000560298.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000169872.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000387916.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000179653.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000490279.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000319469.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000112941.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000208169.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000347953.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000426842.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000266627.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000329336.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000317715.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000471642.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000580983.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000173383.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000556608.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000510992.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000538589.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000209527.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000186218.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000572630.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000249371.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000170629.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000134503.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000494555.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000046538.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000279818.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000351149.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000411438.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000338159.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000531299.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000512240.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000449594.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000024734.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000238449.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000542205.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000459987.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000328940.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000322503.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000090367.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000027972.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000548336.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000326572.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000179142.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000353748.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000133131.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000213765.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000531875.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000246270.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000357941.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000374829.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000223157.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000010192.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000253699.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000314515.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000346232.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000243478.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000353518.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000527260.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000523096.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000197263.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000544495.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000502936.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000578292.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000343852.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000333887.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000203849.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000217951.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000219647.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000204994.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000320425.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000320249.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000051157.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000540372.jpg",
+    "instruction": "Please help me describe the image in detail."
+  },
+  {
+    "image_id": "COCO_val2014_000000419453.jpg",
+    "instruction": "Please help me describe the image in detail."
+  }
+]
